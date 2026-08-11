@@ -1,0 +1,101 @@
+/* Click-to-expand animation for .info-section cards (see js/slide-expander.js) */
+
+.info-section {
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.info-section:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 255, 0, 0.15);
+}
+
+/* Dims the page behind the reveal while it plays */
+.expand-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0);
+    z-index: 999;
+    pointer-events: none;
+    transition: background 0.5s ease;
+}
+
+.expand-backdrop.show {
+    background: rgba(0, 0, 0, 0.75);
+    pointer-events: auto;
+}
+
+/* Full-viewport masked canvas: clip-path is the only thing that animates */
+.expand-canvas {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background-color: #262626;
+    transition: clip-path 0.55s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* The pinned clone inside the canvas never moves or resizes itself */
+.expand-canvas .info-section {
+    position: fixed;
+    margin: 0;
+    cursor: default;
+}
+
+.expand-canvas .info-section:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.expand-close {
+    position: fixed;
+    top: 24px;
+    right: 32px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #00ff00;
+    cursor: pointer;
+    z-index: 1001;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease 0.25s;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-family: inherit;
+}
+
+.expand-close.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.mode-toggle {
+    position: fixed;
+    top: 24px;
+    left: 32px;
+    z-index: 1002;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 6px;
+    font-size: 11px;
+    color: #888;
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    user-select: none;
+}
+
+.mode-toggle .mode-option {
+    padding: 5px 10px;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.mode-toggle .mode-option.active {
+    background: #00ff00;
+    color: #0c0c0c;
+    font-weight: bold;
+}

@@ -5,7 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GatsbyCVOnline</title>
     <link rel="stylesheet" href="css/style.css">
-    
+    <link rel="stylesheet" href="css/expand-animation.css">
+
+    <script src="js/color-extractor.js" defer></script>
+    <script src="js/slide-expander.js" defer></script>
     <script src="js/main.js" defer></script>
 </head>
 <body>
@@ -23,7 +26,8 @@
             <span class="prompt">visitor@portfolio:~$</span> cat personal_cv.txt
         </div>
         
-        <div class="ascii-art">████████████████████████████████████████████████
+        <div class="ascii-art">
+████████████████████████████████████████████████
 █                                              █
 █  ████ ████     ████     ████     ████       █
 █  ████ ████     ████     ████     ████       █
@@ -31,7 +35,43 @@
 █      ████       ████ ████       ████        █
 █  ████████████   ████  █████     █████       █
 █                                              █
-████████████████████████████████████████████████</div>
+████████████████████████████████████████████████
+</div>
+        <div class="ascii-art">
+████████████████████████████████████████████████████████████████████████████████
+█
+█   ██████      ███   █████████  ████████   ████████   █         █
+█  █      █    █   █    █████   █           █       █   █       █
+█  █          █     █    ███    █           █        █   █     █
+█  █   ██ █   █ ███ █     █      ███████    █ █████ █     █   █
+█  █      █   █     █     █             █   █       █      ███
+█  █      █   █     █     █             █   █        █      █
+█   ██████    █     █     █     ████████    ███████ █       █
+█
+████████████████████████████████████████████████████████████████████████████████
+
+
+        </div>
+        <div class="ascii-art">
+                       /$$              /$$                                  /$$$$$$   /$$$$$$  /$$ /$$                    
+                      | $$             | $$                                 /$$__  $$ /$$__  $$| $$|__/                    
+  /$$$$$$   /$$$$$$  /$$$$$$   /$$$$$$$| $$$$$$$  /$$   /$$        /$$$$$$ | $$  \__/| $$  \__/| $$ /$$ /$$$$$$$   /$$$$$$ 
+ /$$__  $$ |____  $$|_  $$_/  /$$_____/| $$__  $$| $$  | $$       /$$__  $$| $$$$    | $$$$    | $$| $$| $$__  $$ /$$__  $$
+| $$  \ $$  /$$$$$$$  | $$   |  $$$$$$ | $$  \ $$| $$  | $$      | $$  \ $$| $$_/    | $$_/    | $$| $$| $$  \ $$| $$$$$$$$
+| $$  | $$ /$$__  $$  | $$ /$$\____  $$| $$  | $$| $$  | $$      | $$  | $$| $$      | $$      | $$| $$| $$  | $$| $$_____/
+|  $$$$$$$|  $$$$$$$  |  $$$$//$$$$$$$/| $$$$$$$/|  $$$$$$$      |  $$$$$$/| $$      | $$      | $$| $$| $$  | $$|  $$$$$$$
+ \____  $$ \_______/   \___/ |_______/ |_______/  \____  $$       \______/ |__/      |__/      |__/|__/|__/  |__/ \_______/
+ /$$  \ $$                                        /$$  | $$                                                                
+|  $$$$$$/                                       |  $$$$$$/                                                                
+ \______/                                         \______/                                                                 
+        </div>
+        <div class="ascii-art">
+ ▗▄▄▖ ▗▄▖▗▄▄▄▖▗▄▄▖▗▄▄▖▗▖  ▗▖     ▗▄▖ ▗▄▄▄▖▗▄▄▄▖▗▖   ▗▄▄▄▖▗▖  ▗▖▗▄▄▄▖
+▐▌   ▐▌ ▐▌ █ ▐▌   ▐▌ ▐▌▝▚▞▘     ▐▌ ▐▌▐▌   ▐▌   ▐▌     █  ▐▛▚▖▐▌▐▌   
+▐▌▝▜▌▐▛▀▜▌ █  ▝▀▚▖▐▛▀▚▖ ▐▌      ▐▌ ▐▌▐▛▀▀▘▐▛▀▀▘▐▌     █  ▐▌ ▝▜▌▐▛▀▀▘
+▝▚▄▞▘▐▌ ▐▌ █ ▗▄▄▞▘▐▙▄▞▘ ▐▌      ▝▚▄▞▘▐▌   ▐▌   ▐▙▄▄▖▗▄█▄▖▐▌  ▐▌▐▙▄▄▖
+                                                                                                                   
+        </div>
         
         <div class="color-bar">
             <div class="color-block red"></div>
@@ -43,7 +83,7 @@
         </div>
         
         <div class="info-grid">
-            <div class="info-section">
+            <div class="info-section" data-href="pages/personal-infos.html">
                 <h3>PERSONAL INFOS</h3>
                 <div class="info-item">
                     <span class="info-label">Name:</span>
@@ -62,12 +102,12 @@
                     <span class="info-value">TwentyOne</span>
                 </div>
                 <div class="info-item">
-                    <span class="info-label">Località:</span>
+                    <span class="info-label">Location:</span>
                     <span class="info-value">Palermo | Sicily | Italy</span>
                 </div>
             </div>
             
-            <div class="info-section">
+            <div class="info-section" data-href="pages/system.html">
                 <h3>SYSTEM</h3>
                 <div class="info-item">
                     <span class="info-label">OS:</span>
@@ -75,18 +115,18 @@
                 </div>
                 <div class="info-item">
                     <span class="info-label">Editor:</span>
-                    <span class="info-value">VS Code / Sublime Text</span>
+                    <span class="info-value">VS Code / Sublime Text / Zed</span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">Shell:</span>
                     <span class="info-value">PowerShell | Anaconda</span>
                 </div>
-                <div class="info-item">
+                <!-- <div class="info-item">
                     <span class="info-label">Projects:</span>
                     <span class="info-value">> 15 Active Ones</span>
-                </div>
+                </div> -->
             </div>
-            <div class="info-section">
+            <div class="info-section" data-href="pages/hardware.html">
                 <h3>HARDWARE</h3>
                 <div class="info-item">
                     <span class="info-label">CPU:</span>

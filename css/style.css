@@ -3,12 +3,17 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scrollbar-width: none;
+    
+}
+::-webkit-scrollbar{
+    display: none;
 }
 
 body {
     font-family: 'JetBrains Mono', monospace;
     background-color: #0c0c0c;
-    color: #00ff00;
+    color: beige;
     line-height: 1.6;
     padding: 20px;
     overflow-x: auto;
@@ -102,7 +107,7 @@ body {
 }
 
 .info-value {
-    color: #00ff00;
+    color: beige;
 }
 
 .skills-grid {
@@ -228,6 +233,7 @@ a:hover {
 
 .red { background-color: #ff0000; }
 .green { background-color: #00ff00; }
+.cream {background-color: beige;}
 .blue { background-color: #0000ff; }
 .magenta { background-color: #ff00ff; }
 .cyan { background-color: #00ffff; }
