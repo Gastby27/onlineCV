@@ -69,7 +69,16 @@ class SlideExpander {
     expand(section) {
         if (this.activeCanvas) return;
 
+        // Ignora l'eventuale translateY(-2px) dell'hover: la rect va misurata
+        // nella posizione di riposo, altrimenti il clone parte 2px più in alto
+        // e "scatta" per allinearsi quando il collapse ricalcola la rect reale.
+        const prevTransition = section.style.transition;
+        const prevTransform = section.style.transform;
+        section.style.transition = 'none';
+        section.style.transform = 'none';
         const rect = section.getBoundingClientRect();
+        section.style.transform = prevTransform;
+        section.style.transition = prevTransition;
 
         const canvas = document.createElement('div');
         canvas.className = 'expand-canvas';
