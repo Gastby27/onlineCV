@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scrollbar-width: none;
+    
+}
+::-webkit-scrollbar{
+    display: none;
+}
+
+body {
+    font-family: 'JetBrains Mono', monospace;
+    background-color: #0c0c0c;
+    color: beige;
+    line-height: 1.6;
+    padding: 1cm;
+    overflow-x: auto;
+}
