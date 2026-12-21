@@ -303,9 +303,18 @@
         </div>
     </div>
     
-    <script  src="dist/utils.js" defer></script>
-    <script  src="dist/color-extractor.js" defer></script>
-    <script  src="dist/slide-expander.js" defer></script>
-    <script  src="dist/main.js" defer></script>
+    <script type="module">
+        import { createFaviconAnimator } from "./dist/favicon-worker/favicon-animator.js";
+
+        const frames = Array.from({ length: 10 }, (_, i) => `./assets/animated/off_arrow_${i+1}.ico`);
+
+        const favicon = createFaviconAnimator({ images: frames, effect: "spin", speed: 5, pause: 0 });
+        favicon.start();
+    </script>
+    <script src="dist/paths.js" defer></script>
+    <script src="dist/utils.js" defer></script>
+    <script src="dist/color-extractor.js" defer></script>
+    <script src="dist/slide-expander.js" defer></script>
+    <script src="dist/main.js" defer></script>
 </body>
 </html>

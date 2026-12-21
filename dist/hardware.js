@@ -1,15 +1,9 @@
-
-
 if (document.querySelector("#current-build")) {
     await populateDom();
 }
 
-
-// async function populateDom(section_id) {
-
-// }
 async function initHardwareArchive() {
-    const hardware = await loadJson("/data/hardware_archive.json");
+    const hardware = await fetch(PATHS.hardwareArchive);
     for (const key in hardware.current_build) {
         const infoItem = document.getElementsByClassName("info-item");
         console.log(infoItem)
@@ -35,7 +29,7 @@ function rainbowify(el) {
 }
 
 async function populateDom(){
-    const hardware = await loadJson("/data/hardware_archive.json");
+    const hardware = await fetch(PATHS.hardwareArchive);
     const section = document.getElementById("current-build")
     const items = section.getElementsByClassName("info-item");
     for (const [i, [key, value]] of Object.entries(hardware.current_build).entries()) {

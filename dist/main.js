@@ -17,9 +17,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
 async function entryPoint(){
     localStorage.setItem("age", "")
-    const ages = await loadJson(AGES_PATH)
-    const settings = await loadJson(SETTINGS_PATH);
-    const hardware = await loadJson(HARDWARE_PATH);
+    const ages = await loadJson(PATHS.agesJson)
+    const settings = await loadJson(PATHS.settingsJson);
+    const hardware = await loadJson(PATHS.hardwareArchive);
     await ageHandling(ages, settings)
     await populateCurrentBuild(hardware)
 
