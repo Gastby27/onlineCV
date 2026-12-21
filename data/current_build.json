@@ -1,0 +1,14 @@
+{
+    "cpu": "amd ryzen 7 7700 tray",
+    "gpu": "rtx 3060m desktop 12Gb Frankestein PELADN",
+    "mobo": "jgynue b650i night devil",
+    "ram": "Juhor ddr5 2x16GB 6000MHz CL38 White-RGB",
+    "ssd": "Western Digital Black SN770 1TB",
+    "psu": "thermalright TR-TPFX750W ITX",
+    "cooler": "IS-67-XT White",
+    "case": "mini itx portable test-bench",
+    "cpu-fan": "TL-B12015 Extrem",
+    "sysfan1": "blank",
+    "pcieM2x4": "blank"
+
+}
