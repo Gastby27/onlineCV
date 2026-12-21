@@ -1,6 +1,0 @@
-rtx 3060 12GB zotac twin edge
-rtx 5070 12GB palit oc
-rx 7600 xt 16GB xfx
-rtx 5060 ti 16GB msi inspire 2X oc
-rtx 5060 ti 8GB msi
-gtx 1660 super 6gb 

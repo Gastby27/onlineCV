@@ -1,0 +1,136 @@
+{
+    
+    "current_build":{
+        "cpu":"amd ryzen 7 7700 tray",
+        "gpu":"rtx 5060 ti 8GB MSI ventus 2x",
+        "mobo":"jgynue b650i night devil",
+        "ram":"Juhor ddr5 2x16GB 6000MHz CL38 White-RGB",
+        "ssd":"Western Digital Black SN770 1TB",
+        "psu":"thermalright TR-TPFX750W ITX",
+        "cooler":"IS-67-XT White",
+        "case":"mini itx portable test-bench",
+        "cpu-fan":"TL-B12015 Extrem",
+        "sysfan1":"blank",
+        "pcieM2x4":"blank"
+
+    },
+
+    "gpus":{
+        "nvidia":[
+            "rtx 3060 12GB zotac twin edge",
+            "rtx 5070 12GB palit oc",
+            "rtx 5070 12GB zotac",
+            "rtx 5060 ti 16GB msi inspire 2X oc",
+            "rtx 5060 ti 8GB msi ventus 2x",
+            "gtx 1660 super 6gb",
+            "gtx 1050 ti 4gb zotac"
+        ],
+                      
+        "amd":[
+            "rx 7600 xt 16GB xfx",
+            "Soyo rx 580 8gb",
+            "XFX rx 590 8gb FatBoy"
+        ]
+    },
+    
+    "cpus":{
+        "amd":[
+            "ryzen 5 9600X tray",
+            "ryzen 7 7700 tray",
+            "ryzen 5 5500",
+            "ryzen 5 5600 tray",
+            "ryzen 5 5600X tray",
+            "ryzen 7 5700G",
+            "ryzen 3 3100"
+        ],
+        "intel":[
+            "core i3 10105F",
+            "core i5 10400"
+        ]
+    },
+
+    "rams":{
+        "crucial":[
+            "ballistix 2x8GB 3600Mhz cyan (black)"
+        ],
+        "kingston":[
+            "hyperX fury 8gb 2666Mhz"
+        ]
+    },
+
+    "mobos":{
+        "gigabyte": [
+            "Gigabyte b450m gaming", 
+            "b650 eagle AX",
+            "b450 aorus elite"
+        ],
+
+        "maxsun":[
+            "b650i e-sport"
+        ],
+
+        "jgynue": [
+            "b650i night devil"
+        ]
+    },
+    
+
+    "psus":{
+        "thermalright":[
+            "TR-TPFX750W ITX"
+        ]
+    },
+
+    "coolers":{
+        "thermalright":[
+            "AXP90-X47"
+        ],
+        "id-cooling":[
+            "IS-67-XT White"
+        ],
+        "cooler-master":[
+            "Qube 500 Flatpack"
+        ],
+        "deepcool":[
+            "captain 240x wb"
+        ]
+    },
+
+    "cases":{
+        "aerocool":[
+            "glider cosmo"
+        ],
+        "golden-field":[
+            "M3S ITX"
+        ],
+        "vultech":[
+            "VCO-A2699"
+        ],
+        "sgpc":[
+            "K49BL",
+            "K49"
+        ],
+        "cooler-master":[
+            ""
+        ],
+        "others":[
+            "mini itx portable test-bench"
+        ]
+    },
+    
+    "fans":{
+        "arctic":[
+            "Arctic P12-W PWM PST"
+        ],
+        "xilence":[
+            "Xilence XPF80.R.PWM"
+        ],
+        "thermalright":[
+            "TL-B12015 Extrem"
+        ],
+        "id-cooling":[
+            ""
+        ]
+    }
+    
+}

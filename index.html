@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GatsbyOfflineArchive</title>
-    <link rel="stylesheet" href"css/style.css">
-    <link rel="stylesheet" href="css/expand-animation.css">
-    <link rel="icon" type="image/x-icon" href="assets/forgottenBeauty.ico">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- <link rel="stylesheet" href="css/expand-animation.css"> -->
+    <!-- <link rel="icon" type="image/x-icon" href="assets/icons/forgottenBeauty.ico"> -->
 
 </head>
 <body>
@@ -17,11 +17,11 @@
                 <div class="btn minimize"></div>
                 <div class="btn maximize"></div>
             </div>
-            <div class="terminal-title">terminal - personal_CV.html</div>
+            <div class="terminal-title">terminal - gatsbyArchive.html</div>
         </div>
         
         <div class="command-line">
-            <span class="prompt">visitor@portfolio:~$</span> cat personal_cv.txt
+            <span class="prompt">visitor@portfolio:~$</span> cat gatsbyArchive.log
         </div>
         
         <!-- <div class="ascii-art">
@@ -60,7 +60,8 @@
       ▐███▌ ▀░ ░░▒▒▒▓▌ ▀░░░░░▒▓▌▐░░░▒▒▒▒▓▀ ▐▒░░▒░░█░▀       ▐███▌     ▀░░░▒▒▓▓▀ ▐░░░░▌     ▐░░░░▌     ▐░░░░▌▐░░ ▌▐█░▒▒▌▐░█░▌ ▀▓▓▒▒▒░░░▌
  ▐░▒█▌▐█▓▒▌                                            ▐░▒█▌▐█▓▒▌                                                                      
  ▐▒▓█▌▐▓▒░▌                                            ▐▒▓█▌▐▓▒░▌                                                                      
-  ▀▀▀▀▀▀▀▀                                              ▀▀▀▀▀▀▀▀</div>      
+  ▀▀▀▀▀▀▀▀                                              ▀▀▀▀▀▀▀▀
+</div>      
         <div class="color-bar">
             <div class="color-block red"></div>
             <div class="color-block green"></div>
@@ -87,7 +88,7 @@
                 </div>
                 <div class="info-item">
                     <span class="info-label">Age:</span>
-                    <span class="info-value">TwentyOne</span>
+                    <span class="info-value" id="age">Blank</span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">Location:</span>
@@ -99,62 +100,66 @@
                 <h3>SYSTEM</h3>
                 <div class="info-item">
                     <span class="info-label">OS:</span>
-                    <span class="info-value">Microsoft Windows 24 H2</span>
+                    <span class="info-value" id="os">Microsoft Windows 26H2</span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">Editor:</span>
-                    <span class="info-value">VS Code / Sublime Text / Zed</span>
+                    <span class="info-value" id="text-editors">VS Code | Sublime Text | Zed | NeoVim</span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">Shell:</span>
-                    <span class="info-value">PowerShell | Anaconda</span>
+                    <span class="info-value">PowerShell | Anaconda | Git</span>
                 </div>
                 <!-- <div class="info-item">
                     <span class="info-label">Projects:</span>
                     <span class="info-value">> 15 Active Ones</span>
                 </div> -->
             </div>
-            <div class="info-section" data-href="pages/hardware.html">
+            <div class="info-section" id="current-build" data-href="pages/hardware.html">
                 <h3>HARDWARE</h3>
                 <div class="info-item">
                     <span class="info-label">CPU:</span>
-                    <span class="info-value">AMD Ryzen 5 5500 3.6GHz</span>
+                    <span class="info-value" id="cpu"></span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">GPU:</span>
-                    <span class="info-value">Zotac NVidia RTX 3060 twin edge OC 12GB GDDR6</span>
+                    <span class="info-value" id="gpu"></span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">MoBo:</span>
-                    <span class="info-value">Gigabyte B450m Gaming</span>
+                    <span class="info-value" id="mobo"></span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">RAM:</span>
+                    <span class="info-value" id="ram"></span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">SSD:</span>
-                    <span class="info-value">Western Digital Black SN770 1TB</span>
+                    <span class="info-value" id="ssd"></span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">PSU:</span>
-                    <span class="info-value">ThermalRight TR-TPFX750W ITX</span>
+                    <span class="info-value" id="psu"></span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">Cooler:</span>
-                    <span class="info-value">ThermalRight AXP90-X47</span>
+                    <span class="info-value" id="cooler"></span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">Case:</span>
-                    <span class="info-value">Golden Field M3S ITX</span>
+                    <span class="info-value" id="case"></span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">SYSFan1:</span>
-                    <span class="info-value">Arctic P12-W PWM PST x3 </span>
+                    <span class="info-value" id="sysfan1"></span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">SYSFan2:</span>
-                    <span class="info-value">Xilence XPF80.R.PWM</span>
+                    <span class="info-value" id="sysfan2"></span>
                 </div>
-                <div class="info-item">
-                    <span class="info-label">Network expansion card:</span>
-                    <span class="info-value">Golden Field M3S ITX</span>
+                <div class="info-item" id>
+                    <span class="info-label">pcieM2x4:</span>
+                    <span class="info-value" id="ex-card"></span>
                 </div>
             </div>
         </div>
@@ -166,9 +171,21 @@
         <div class="skills-grid">
             <div class="info-section">
                 <h3>Languages</h3>
+                <div>C
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 75%"></div>
+                    </div>
+                </div>
+                <br>
                 <div>JavaScript
                     <div class="skill-bar">
                         <div class="skill-fill" style="width: 75%"></div>
+                    </div>
+                </div>
+                <br>
+                <div>HTML/CSS
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 85%"></div>
                     </div>
                 </div>
                 <br>
@@ -178,9 +195,15 @@
                     </div>
                 </div>
                 <br>
-                <div>HTML/CSS
+                <div>Odin
                     <div class="skill-bar">
-                        <div class="skill-fill" style="width: 85%"></div>
+                        <div class="skill-fill" style="width: 75%"></div>
+                    </div>
+                </div>
+                <br>
+                <div>Rust
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="width: 30%"></div>
                     </div>
                 </div>
             </div>
@@ -193,16 +216,13 @@
         </div>
         
         <div class="experience-item">
-            
-        </div>
-        
-        <div class="experience-item">
-            <div class="job-title">Frontend Developer</div>
-            <div class="company">StartupXYZ</div>
-            <div class="date">2020 - 2022</div>
+            <div class="job-title">blank</div>
+            <div class="company">blank</div>
+            <div class="date">9999</div>
             <p style="color: #888; margin-top: 8px;">
-                Creazione interfacce utente responsive e implementazione di sistemi di autenticazione. 
-                Collaborazione stretta con team UX/UI per migliorare user experience.
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
+                Quo tempore ipsa sunt? Laboriosam perferendis vero itaque provident perspiciatis vel animi aperiam beatae architecto exercitationem cum minus
+                maiores, amet nostrum quo.
             </p>
         </div>
         
@@ -212,11 +232,12 @@
         
         <div class="project-grid">
             <div class="project-card">
-                <div class="project-title">E-Commerce Platform</div>
-                <div class="project-tech">React, Node.js, MongoDB</div>
+                <div class="project-title">blank</div>
+                <div class="project-tech">blank</div>
                 <div class="project-desc">
-                    Piattaforma completa per vendite online con gestione inventario, 
-                    pagamenti integrati e dashboard amministratore.
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. At numquam expedita 
+                    iure modi provident! Cumque explicabo delectus quis nemo reprehenderit fugit magnam, soluta reiciendis quod enim
+                    aperiam nisi eligendi earum.
                 </div>
             </div>
             
@@ -245,17 +266,29 @@
         
         <div class="contact-grid">
             <div class="contact-item">
-                <span class="contact-icon">📧</span>
+                <span class="contact-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                        <path d="M61.4 64C27.5 64 0 91.5 0 125.4 0 126.3 0 127.1 .1 128L0 128 0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-256-.1 0c0-.9 .1-1.7 .1-2.6 0-33.9-27.5-61.4-61.4-61.4L61.4 64zM464 192.3L464 384c0 8.8-7.2 16-16 16L64 400c-8.8 0-16-7.2-16-16l0-191.7 154.8 117.4c31.4 23.9 74.9 23.9 106.4 0L464 192.3zM48 125.4C48 118 54 112 61.4 112l389.2 0c7.4 0 13.4 6 13.4 13.4 0 4.2-2 8.2-5.3 10.7L280.2 271.5c-14.3 10.8-34.1 10.8-48.4 0L53.3 136.1c-3.3-2.5-5.3-6.5-5.3-10.7z"/>
+                    </svg>
+                </span>
                 <a href="mailto:gabrielespatolajobs@gmail.com">gabrielespatolajobs@gmail.com</a>
             </div>
             
             <div class="contact-item">
-                <span class="contact-icon">🔗</span>
+                <span class="contact-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                        <path d="M64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-320c0-35.3-28.7-64-64-64L64 32zm5 170.2l66.5 0 0 213.8-66.5 0 0-213.8zm71.7-67.7a38.5 38.5 0 1 1 -77 0 38.5 38.5 0 1 1 77 0zM317.9 416l0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2-66.4 0z"/>
+                    </svg>
+                </span>
                 <a href="https://linkedin.com/in/tuoprofilo">LinkedIn</a>
             </div>
             
             <div class="contact-item">
-                <span class="contact-icon">💻</span>
+                <span class="contact-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                        <path d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"/>
+                    </svg>
+                </span>
                 <a href="https://github.com/Gatsby27" >GitHub</a>
             </div>
             
@@ -270,8 +303,9 @@
         </div>
     </div>
     
-    <script src="js/color-extractor.js" defer></script>
-    <script src="js/slide-expander.js" defer></script>
-    <script src="js/main.js" defer></script>
+    <script  src="dist/utils.js" defer></script>
+    <script  src="dist/color-extractor.js" defer></script>
+    <script  src="dist/slide-expander.js" defer></script>
+    <script  src="dist/main.js" defer></script>
 </body>
 </html>

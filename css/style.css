@@ -10,6 +10,14 @@
     display: none;
 }
 
+:root{
+    --cyan:#1a1a1a;
+    --teal:#00ffff;
+    --bright-green:#00ff00;
+    --light-grey: hsl(0, 0%, 71%);;
+    
+}
+
 body {
     font-family: 'JetBrains Mono', monospace;
     background-color: #0c0c0c;
@@ -20,15 +28,35 @@ body {
 }
 
 .terminal {
-    background-color: #1a1a1a;
+    position: relative;
+    background-color: var(--cyan);
     border: 2px solid #333;
     border-radius: 8px;
     padding: 20px;
     max-width: 100%;
     margin: 0 auto;
-    box-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+    /* box-shadow: 0 0 20px 20px color-mix(in srgb, var(--light-grey) 50%, transparent); */
     /* box-shadow: inset 0 0 20px rgba(0, 255, 0, 0.5); */
+    /* animation: shadow-fade 0.5s ease-in infinite alternate ; */
 }
+.terminal::after {
+    content: "";
+    position: absolute;
+    inset: 0;                      /* copre tutto l'elemento */
+    border-radius: inherit;
+    box-shadow: 0 0 20px 20px color-mix(in srgb, var(--light-grey) 50%, transparent);
+    opacity: 0.6;
+    pointer-events: none;          /* non intercetta i click */
+    animation: shadow-pulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes shadow-pulse {
+    to { opacity: 1; }
+}
+/* @keyframes shadow-fade{
+    from {box-shadow: 0 0 20px 20px color-mix(in srgb, var(--light-grey) 50%, transparent);}
+    to {box-shadow: 0 0 10px 10px color-mix(in srgb, var(--light-grey) 50%, transparent);}
+} */
 
 .terminal-header {
     display: flex;
@@ -60,8 +88,21 @@ body {
 }
 
 .command-line {
-    color: #00ff00;
+    color: orange;
     margin-bottom: 20px;
+    animation:fading 2s linear infinite alternate;
+    
+}
+
+@keyframes fading{
+    from {
+        /* color: rgba(231, 151, 4, 1); */
+        color: red;
+    }
+    to  {
+        /* color: rgba(169, 163, 152, 1); */
+        color: blue;
+    }
 }
 
 .prompt {
@@ -87,13 +128,42 @@ body {
     background-color: #262626;
     padding: 15px;
     border-radius: 5px;
-    border-left: 3px solid #00ff00;
+    border-left: 3px solid beige;
 }
 
-.info-section h3 {
+#current-build, .info-section h3 {
     color: #00ffff;
     margin-bottom: 10px;
     font-size: 16px;
+}
+#current-build, .info-section {
+    visibility: visible;
+}
+
+#current-build, .info-section.loaded {
+    visibility: visible;
+}
+.rainbow {
+    /* background: linear-gradient(45deg, red, orange, yellow, green, cyan, blue, violet, red); */
+    /* background: linear-gradient(90deg,
+        hsl(0, 60%, 65%),
+        hsl(30, 60%, 65%),
+        hsl(55, 60%, 65%),
+        hsl(130, 60%, 65%),
+        hsl(185, 60%, 65%),
+        hsl(220, 60%, 65%),
+        hsl(280, 60%, 65%),
+        hsl(0, 60%, 65%)); */
+    background: linear-gradient(90deg, grey, purple);
+    background-size: 200% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: rainbow-scroll 5s linear infinite;
+}
+
+@keyframes rainbow-scroll {
+    to { background-position: 200% 0; }
 }
 
 .info-item {
@@ -127,7 +197,7 @@ body {
 
 .skill-fill {
     height: 100%;
-    background: linear-gradient(90deg, #00ff00, #00ffff);
+    background: linear-gradient(90deg, var(--cyan), color-mix(in srgb, var(--teal) 40%, transparent));
     transition: width 2s ease-in-out;
 }
 
@@ -169,7 +239,8 @@ body {
 }
 
 .project-card:hover {
-    border-color: #00ff00;
+    box-shadow: 0 0 1rem grey;
+    transition: box-shadow .15s linear;
 }
 
 .project-title {
@@ -189,34 +260,53 @@ body {
     font-size: 14px;
 }
 
-.contact-grid {
+/* .contact-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
     margin: 30px 0;
+} */
+
+.contact-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+    margin: 5%;
 }
 
 .contact-item {
     display: flex;
     align-items: center;
     gap: 10px;
-    color: #00ff00;
     
 }
 
 .contact-icon {
-    color: #00ffff;
+    width: 1.5em;            /* same box for emoji and svg */
+    height: 1.5em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-icon svg {
+    width: 2rem;
+    fill: var(--light-grey); /* inherit the cyan from .contact-icon */
 }
 
 a {
-    color: #00ffff;
+    color: var(--teal);
     text-decoration: none;
     transition: all 0.15s linear;
+    border-radius: 0.4rem;
+    padding: 0 4px;
 }
 
 a:hover {
-    color: #1a1a1a;
-    background-color: #00ffff;
+    border-radius: .4rem;
+    color: var(--cyan);
+    background-color: var(--teal);
 }
 
 .color-bar {
