@@ -19,9 +19,9 @@ async function entryPoint(){
     localStorage.setItem("age", "")
     const ages = await loadJson(PATHS.agesJson)
     const settings = await loadJson(PATHS.settingsJson);
-    const hardware = await loadJson(PATHS.hardwareArchive);
+    const currentBuild = await loadJson(PATHS.currentBuild);
     await ageHandling(ages, settings)
-    await populateCurrentBuild(hardware)
+    await populateCurrentBuild(currentBuild)
 
 }
 
@@ -68,7 +68,7 @@ function typeText(el, text = el.textContent, delay = 50) {
 }
 
 async function populateCurrentBuild(hardware){
-    const section = document.getElementById("current-build")
+    // const section = document.getElementById("current-build")
     // const items = section.getElementsByClassName("info-item");
     // for (const [i, [key, value]] of Object.entries(hardware.current_build).entries()) {
     //     const item = document.createElement("div")
@@ -90,9 +90,8 @@ async function populateCurrentBuild(hardware){
     //     section.appendChild(item)
     // }
 
-    // const values = Object.values(hardware.current_build);
     const items = document.querySelectorAll("#current-build .info-item .info-value");
-    const entries = Object.entries(hardware.current_build);
+    const entries = Object.entries(hardware);
 
     for (const [i, [key, value]] of entries.entries()) {
         const item = items[i];

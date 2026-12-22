@@ -104,11 +104,11 @@
                 </div>
                 <div class="info-item">
                     <span class="info-label">Editor:</span>
-                    <span class="info-value" id="text-editors">VS Code | Sublime Text | Zed | NeoVim</span>
+                    <span class="info-value" id="text-editors">VS Code | Atom |Sublime Text | Zed | NeoVim</span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">Shell:</span>
-                    <span class="info-value">PowerShell | Anaconda | Git</span>
+                    <span class="info-value">PowerShell | Anaconda | Bash</span>
                 </div>
                 <!-- <div class="info-item">
                     <span class="info-label">Projects:</span>
@@ -308,13 +308,13 @@
 
         const frames = Array.from({ length: 10 }, (_, i) => `./assets/animated/off_arrow_${i+1}.ico`);
 
-        const favicon = createFaviconAnimator({ images: frames, effect: "spin", speed: 5, pause: 0 });
+        const favicon = createFaviconAnimator({ images: frames, effect: "spin", speed: 2, pause: 0 });
         favicon.start();
     </script>
     <script src="dist/paths.js" defer></script>
     <script src="dist/utils.js" defer></script>
-    <script src="dist/color-extractor.js" defer></script>
-    <script src="dist/slide-expander.js" defer></script>
+    <!-- <script src="dist/color-extractor.js" defer></script>
+    <script src="dist/slide-expander.js" defer></script> -->
     <script src="dist/main.js" defer></script>
 </body>
 </html>
