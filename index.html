@@ -7,6 +7,21 @@
     <link rel="stylesheet" href="css/style.css">
     <!-- <link rel="stylesheet" href="css/expand-animation.css"> -->
     <!-- <link rel="icon" type="image/x-icon" href="assets/icons/forgottenBeauty.ico"> -->
+    <script>
+        function showDebug(message) {
+            const line = document.createElement("pre");
+            line.style.cssText = "color:red;white-space:pre-wrap";
+            line.textContent = message;
+            document.documentElement.appendChild(line);
+        }
+
+        window.addEventListener("error", (e) =>
+            showDebug(`${e.message} (${e.filename}:${e.lineno})`)
+        );
+        window.addEventListener("unhandledrejection", (e) =>
+            showDebug(`Promise: ${e.reason}`)
+        );
+    </script>
 
 </head>
 <body>
@@ -72,19 +87,19 @@
         </div>
         
         <div class="info-grid">
-            <div class="info-section" data-href="pages/personal-infos.html">
+            <div class="info-section" id="personal-infos" data-href="pages/personal-infos.html">
                 <h3>PERSONAL INFOS</h3>
                 <div class="info-item">
                     <span class="info-label">Name:</span>
-                    <span class="info-value">Gabriele</span>
+                    <span class="info-value">blank</span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">Nick-Name:</span>
-                    <span class="info-value">Gatsby</span>
+                    <span class="info-value">blank</span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">Role:</span>
-                    <span class="info-value">Creative</span>
+                    <span class="info-value">blank</span>
                 </div>
                 <div class="info-item">
                     <span class="info-label">Age:</span>
@@ -92,11 +107,11 @@
                 </div>
                 <div class="info-item">
                     <span class="info-label">Location:</span>
-                    <span class="info-value">Palermo | Sicily | Italy</span>
+                    <span class="info-value">blank</span>
                 </div>
             </div>
             
-            <div class="info-section" data-href="pages/system.html">
+            <div class="info-section" id="system" data-href="pages/system.html">
                 <h3>SYSTEM</h3>
                 <div class="info-item">
                     <span class="info-label">OS:</span>
@@ -242,20 +257,22 @@
             </div>
             
             <div class="project-card">
-                <div class="project-title">Task Manager app</div>
-                <div class="project-tech">Vue.js, Firebase, PWA</div>
+                <div class="project-title">Blank</div>
+                <div class="project-tech">Blank</div>
                 <div class="project-desc">
-                    Applicazione web progressiva per gestione progetti e task, 
-                    con sincronizzazione offline e notifiche push.
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. At numquam expedita 
+                    iure modi provident! Cumque explicabo delectus quis nemo reprehenderit fugit magnam, soluta reiciendis quod enim
+                    aperiam nisi eligendi earum.
                 </div>
             </div>
             
             <div class="project-card">
-                <div class="project-title">Data Visualization Tool</div>
-                <div class="project-tech">D3.js, Python, Flask</div>
+                <div class="project-title">Blank</div>
+                <div class="project-tech">Blank</div>
                 <div class="project-desc">
-                    Tool interattivo per visualizzazione di grandi dataset con 
-                    grafici dinamici e export in diversi formati.
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. At numquam expedita 
+                    iure modi provident! Cumque explicabo delectus quis nemo reprehenderit fugit magnam, soluta reiciendis quod enim
+                    aperiam nisi eligendi earum.
                 </div>
             </div>
         </div>
@@ -265,37 +282,32 @@
         </div>
         
         <div class="contact-grid">
-            <div class="contact-item">
+            <a class="contact-item" href="mailto:gabrielespatolajobs@gmail.com">
                 <span class="contact-icon">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
                         <path d="M61.4 64C27.5 64 0 91.5 0 125.4 0 126.3 0 127.1 .1 128L0 128 0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-256-.1 0c0-.9 .1-1.7 .1-2.6 0-33.9-27.5-61.4-61.4-61.4L61.4 64zM464 192.3L464 384c0 8.8-7.2 16-16 16L64 400c-8.8 0-16-7.2-16-16l0-191.7 154.8 117.4c31.4 23.9 74.9 23.9 106.4 0L464 192.3zM48 125.4C48 118 54 112 61.4 112l389.2 0c7.4 0 13.4 6 13.4 13.4 0 4.2-2 8.2-5.3 10.7L280.2 271.5c-14.3 10.8-34.1 10.8-48.4 0L53.3 136.1c-3.3-2.5-5.3-6.5-5.3-10.7z"/>
                     </svg>
                 </span>
-                <a href="mailto:gabrielespatolajobs@gmail.com">gabrielespatolajobs@gmail.com</a>
-            </div>
+                <span class="contact-label">gabrielespatolajobs@gmail.com</span>
+            </a>
             
-            <div class="contact-item">
+            <a class="contact-item" href="https://linkedin.com/in/tuoprofilo">
                 <span class="contact-icon">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                         <path d="M64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-320c0-35.3-28.7-64-64-64L64 32zm5 170.2l66.5 0 0 213.8-66.5 0 0-213.8zm71.7-67.7a38.5 38.5 0 1 1 -77 0 38.5 38.5 0 1 1 77 0zM317.9 416l0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2-66.4 0z"/>
                     </svg>
                 </span>
-                <a href="https://linkedin.com/in/tuoprofilo">LinkedIn</a>
-            </div>
+                <span class="contact-label">LinkedIn</span>
+            </a>
             
-            <div class="contact-item">
+            <a class="contact-item" href="https://github.com/Gatsby27">
                 <span class="contact-icon">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
                         <path d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"/>
                     </svg>
                 </span>
-                <a href="https://github.com/Gatsby27" >GitHub</a>
-            </div>
-            
-            <div class="contact-item">
-                <span class="contact-icon">🌐</span>
-                <a href="https://gatsbycvoffline.com/portfolio">Portfolio</a>
-            </div>
+                <span class="contact-label">GitHub</span>
+            </a>
         </div>
         
         <div class="command-line" style="margin-top: 40px;">

@@ -7,5 +7,7 @@ const PATHS = {
   currentBuild: fromRoot("data/current_build.json"),
   settingsJson: fromRoot("data/settings.json"),
   agesJson: fromRoot("data/ages.json"),
+  system: fromRoot("data/system.json"),
+  personalInfos: fromRoot("data/personal_infos.json")
   
 };

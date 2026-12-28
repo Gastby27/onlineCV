@@ -19,10 +19,42 @@ async function entryPoint(){
     localStorage.setItem("age", "")
     const ages = await loadJson(PATHS.agesJson)
     const settings = await loadJson(PATHS.settingsJson);
+    const system = await loadJson(PATHS.system)
     const currentBuild = await loadJson(PATHS.currentBuild);
-    await ageHandling(ages, settings)
+    const personalInfos = await loadJson(PATHS.personalInfos)
+    // await ageHandling(ages, settings)
     await populateCurrentBuild(currentBuild)
+    await populateSystem(system)
+    await populatePersonalInfos(personalInfos, ages, settings)
 
+}
+
+async function populatePersonalInfos(infos, ages, settings) {
+    const items = document.querySelectorAll(".info-grid .info-section#personal-infos .info-item .info-value");
+
+    for (const [i, value] of Object.values(infos).entries()) {
+        const item = items[i];
+        if (!item) break;
+
+        if (item.id === "age") {
+            await ageHandling(ages, settings);
+            continue;
+        }
+
+        typeText(item, String(value));
+    }
+}
+
+async function populateSystem(system){
+    const items = document.querySelectorAll(".info-grid .info-section#system .info-item .info-value");
+
+    for (const [i, value] of Object.values(system).entries()) {
+        const item = items[i];
+        if (!item) break;
+
+
+        typeText(item, String(value));
+    }
 }
 
 // async function ageHandling(ages, settings){
@@ -107,9 +139,8 @@ async function populateCurrentBuild(hardware){
     }
 }
 
-async function ageHandling(ages, settings) {
-    const savedAge = localStorage.getItem("age");
 
+async function ageHandling(ages, settings) {
     const today = new Date();
     const birthday = new Date(settings.bday);
 
@@ -125,14 +156,9 @@ async function ageHandling(ages, settings) {
         age--;
     }
 
-    if (!savedAge || Number(savedAge) !== age) {
-        localStorage.setItem("age", age);
-
-        const ageElement = document.getElementById("age");
-
-        ageElement.innerText =
-            ages[`${Math.floor(age / 10)}0`] + ages[age % 10];
-    }
+    typeText(document.getElementById("age"),
+        String(ages[`${Math.floor(age / 10)}0`] + ages[age % 10]))
+                
 }
 
 entryPoint();
