@@ -28,9 +28,9 @@
     <div class="terminal">
         <div class="terminal-header">
             <div class="terminal-buttons">
-                <div class="btn close"></div>
-                <div class="btn minimize"></div>
-                <div class="btn maximize"></div>
+                <button class="btn close"></button>
+                <button class="btn minimize"></button>
+                <button class="btn maximize"></button>
             </div>
             <div class="terminal-title">terminal - gatsbyArchive.html</div>
         </div>
@@ -63,7 +63,7 @@
 █
 ████████████████████████████████████████████████████████████████████████████████ -->
 
-<div class="acii-art">
+<!-- <div class="acii-art">
                       ▐░░░▒▌               ▐▒▒▒                                  ▄░░▒▒▒▒▓█▌ ▄░░▒▒▒▒▓█▌▐░░░▒▌                           
  ▄░░▒▓▒ ░▄            ▐░▒▒▒▌               ▐▓▓▒       ▐█░░▒▌▐ ░▒▌               ▐░▒▒▒▌▐▓██▌▐░▒▒▒▌▐▓██▌▐░▒▒▒▌                           
 ▐░▒▓▓▌▐░▒▓▌           ▐▒▒▓▓▌               ▐▀▓▓       ▐░▒▓▓▌▐░▒▓▌               ▐▒▒▓▓▌     ▐▒▒▓▓▌     ▐▒▒▓▓▌                           
@@ -76,7 +76,7 @@
  ▐░▒█▌▐█▓▒▌                                            ▐░▒█▌▐█▓▒▌                                                                      
  ▐▒▓█▌▐▓▒░▌                                            ▐▒▓█▌▐▓▒░▌                                                                      
   ▀▀▀▀▀▀▀▀                                              ▀▀▀▀▀▀▀▀
-</div>      
+</div>       -->
         <div class="color-bar">
             <div class="color-block red"></div>
             <div class="color-block green"></div>
@@ -132,6 +132,7 @@
             </div>
             <div class="info-section" id="current-build" data-href="pages/hardware.html">
                 <h3>HARDWARE</h3>
+                <!-- current-build:start -->
                 <div class="info-item">
                     <span class="info-label">CPU:</span>
                     <span class="info-value" id="cpu"></span>
@@ -176,6 +177,7 @@
                     <span class="info-label">pcieM2x4:</span>
                     <span class="info-value" id="ex-card"></span>
                 </div>
+                <!-- current-build:end -->
             </div>
         </div>
         
@@ -184,6 +186,7 @@
         </div>
         
         <div class="skills-grid">
+            <!-- skills-grid:start -->
             <div class="info-section">
                 <h3>Languages</h3>
                 <div>C
@@ -222,7 +225,7 @@
                     </div>
                 </div>
             </div>
-            
+            <!-- skills-grid:end -->
             
         </div>
 
@@ -231,6 +234,7 @@
         </div>
         
         <div class="experience-item">
+            <!-- experience-item:start -->
             <div class="job-title">blank</div>
             <div class="company">blank</div>
             <div class="date">9999</div>
@@ -241,6 +245,7 @@
             </p>
         </div>
         
+        <!-- experience-item:start -->
         <div class="command-line">
             <span class="prompt">visitor@portfolio:~$</span> ls projects/
         </div>
@@ -250,29 +255,6 @@
                 <div class="project-title">blank</div>
                 <div class="project-tech">blank</div>
                 <div class="project-desc">
-                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. At numquam expedita 
-                    iure modi provident! Cumque explicabo delectus quis nemo reprehenderit fugit magnam, soluta reiciendis quod enim
-                    aperiam nisi eligendi earum.
-                </div>
-            </div>
-            
-            <div class="project-card">
-                <div class="project-title">Blank</div>
-                <div class="project-tech">Blank</div>
-                <div class="project-desc">
-                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. At numquam expedita 
-                    iure modi provident! Cumque explicabo delectus quis nemo reprehenderit fugit magnam, soluta reiciendis quod enim
-                    aperiam nisi eligendi earum.
-                </div>
-            </div>
-            
-            <div class="project-card">
-                <div class="project-title">Blank</div>
-                <div class="project-tech">Blank</div>
-                <div class="project-desc">
-                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. At numquam expedita 
-                    iure modi provident! Cumque explicabo delectus quis nemo reprehenderit fugit magnam, soluta reiciendis quod enim
-                    aperiam nisi eligendi earum.
                 </div>
             </div>
         </div>
@@ -293,14 +275,14 @@
             
             <a class="contact-item" href="https://linkedin.com/in/tuoprofilo">
                 <span class="contact-icon">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                    <svg  viewBox="0 0 448 512">
                         <path d="M64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-320c0-35.3-28.7-64-64-64L64 32zm5 170.2l66.5 0 0 213.8-66.5 0 0-213.8zm71.7-67.7a38.5 38.5 0 1 1 -77 0 38.5 38.5 0 1 1 77 0zM317.9 416l0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2-66.4 0z"/>
                     </svg>
                 </span>
                 <span class="contact-label">LinkedIn</span>
             </a>
             
-            <a class="contact-item" href="https://github.com/Gatsby27">
+            <a class="contact-item" href="https://github.com/gastby27">
                 <span class="contact-icon">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
                         <path d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"/>

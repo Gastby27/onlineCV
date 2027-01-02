@@ -1,4 +1,5 @@
 async function loadJson(path) {
-    const res = await fetch(path);
-    return res.json();
+    const response = await fetch(path);
+    if (!response.ok) throw new Error(`${path}: ${response.status}`);
+    return response.json();
 }

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Component View - GatsbyOfflineArchive</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        html,
+        body {
+            height: 100%;
+            padding: 0;
+            overflow: hidden;
+            background: transparent;
+        }
+
+        .terminal {
+            height: 100%;
+            border: 0;
+            border-radius: 18px;
+            background: transparent;
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .terminal::after {
+            display: none;
+        }
+
+        .terminal-header,
+        .command-line {
+            flex: 0 0 auto;
+        }
+
+        #component-view {
+            flex: 1 1 auto;
+            min-height: 0;
+            max-height: none;
+            margin-top: 0;
+            border: 0;
+        }
+
+        .terminal > .command-line:last-of-type {
+            margin-top: 12px;
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="terminal">
+        <div class="terminal-header">
+            <div class="terminal-buttons">
+                <div class="btn close"></div>
+                <div class="btn minimize"></div>
+                <div class="btn maximize"></div>
+            </div>
+            <div class="terminal-title">terminal - component-3d.html</div>
+        </div>
+
+        <div class="command-line">
+            <span class="prompt">visitor@portfolio:~$</span> <span id="component-name">component</span>
+        </div>
+
+        <canvas id="component-view" aria-label="3D component viewer" width="900" height="520"></canvas>
+
+        <div class="command-line" style="margin-top: 40px;">
+            <span class="prompt">visitor@portfolio:~$</span> <a href="../index.html">cd ..</a>
+        </div>
+    </div>
+
+    <script>
+        const component = new URLSearchParams(window.location.search).get("component") || "unknown";
+        document.getElementById("component-name").textContent = `./view-3d ${component}`;
+        document.title = `${component} - 3D Component View`;
+        document.getElementById("component-view").setAttribute("aria-label", `3D view of ${component}`);
+        document.querySelector(".btn.close").addEventListener("click", () => {
+            window.parent.postMessage("close-component-viewer", "*");
+        });
+    </script>
+</body>
+</html>

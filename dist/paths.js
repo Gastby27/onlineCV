@@ -8,6 +8,7 @@ const PATHS = {
   settingsJson: fromRoot("data/settings.json"),
   agesJson: fromRoot("data/ages.json"),
   system: fromRoot("data/system.json"),
-  personalInfos: fromRoot("data/personal_infos.json")
+  personalInfos: fromRoot("data/personal_infos.json"),
+  projects: fromRoot("data/projects.json")
   
 };
